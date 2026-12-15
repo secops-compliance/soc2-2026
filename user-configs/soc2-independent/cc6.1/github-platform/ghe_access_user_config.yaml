@@ -1,8 +1,0 @@
-ghe_access:
-  output_type:
-    - Collaborators
-  collaborators:
-    - org_name: "{{SOC2_EVIDENCE_OWNER}}"
-      permission_type: "both"
-      repo_name:
-        - "{{SOC2_EVIDENCE_REPO_NAME}}"
