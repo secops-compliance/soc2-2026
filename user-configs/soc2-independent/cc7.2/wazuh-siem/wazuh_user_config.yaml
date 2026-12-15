@@ -1,0 +1,7 @@
+wazuh:
+  output_type: files
+  dashboard: "Threat Hunting"
+  agent_id: "{{SOC2_WAZUH_AGENT_ID}}"
+  actions:
+    capture_screenshot: true
+    download_pdf: false
