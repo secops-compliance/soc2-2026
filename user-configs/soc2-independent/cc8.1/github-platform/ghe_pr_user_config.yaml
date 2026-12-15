@@ -1,0 +1,14 @@
+ghe_pr:
+  export_to_pdf: true
+  take_screenshot: true
+  output_type: "listing"
+  listing:
+    screenshot_or_pdf: false
+    filter_options:
+      repos:
+        - repo_name: "{{SOC2_EVIDENCE_REPO}}"
+          status: "closed"
+          sub_title: ""
+          date_range:
+            - ""
+            - ""
