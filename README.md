@@ -1,3 +1,4 @@
-# SOC 2 (2026) IDR Definitions & Collector Configurations
+# SOC 2 (2026) — Information & Data Requests (IDRs)
 
-Independent SOC 2 IDR definitions and GitHub/Wazuh collector configurations.
+This repository tracks SOC 2 audit IDRs as GitHub Issues.
+Collector `user-configs` remain local in the application repository.
