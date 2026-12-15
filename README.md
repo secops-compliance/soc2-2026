@@ -1,2 +1,3 @@
-# soc2-2026
-SOC 2 (2026) Independent IDR Definitions and Collector Configurations
+# SOC 2 (2026) IDR Definitions & Collector Configurations
+
+Independent SOC 2 IDR definitions and GitHub/Wazuh collector configurations.
